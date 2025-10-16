@@ -16,7 +16,7 @@ const SignUp = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      console.log("hi");
+      console.log("hi")
 
       const res = await axios.post("http://localhost:3000/api/users/add", { fullname,email,password },{
        
@@ -37,8 +37,8 @@ const SignUp = () => {
       setFullname('')
       setEmail('')
       setPassword('')
-    } catch (err) {
-      console.log("error : ", err)
+    } catch (error) {
+      console.log("error : ", error)
     }
 
   }
